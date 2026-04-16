@@ -1,0 +1,29 @@
+@import url("global.css");
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+h1 {
+    margin-bottom: 4rem;
+    text-align: center;
+}
+
+#login {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    max-width: 379px;
+}
+
+#login a {
+    text-align: center;
+    text-decoration: underline;
+}

@@ -1,0 +1,289 @@
+@import url("global.css");
+
+#introduction {
+	display: flex;
+	align-items: center;
+}
+#introduction figure {
+	flex: 1
+}
+#introduction img {
+	display: block;
+	margin: auto;
+	width: 80%;
+}
+
+#introduction article {
+	flex: 1
+}
+#introduction h2 {
+	margin-bottom: 1em;
+}
+
+#introduction p {
+	margin-bottom: 0.5em;
+}
+
+#portfolio .portfolio-header {
+	padding-bottom: 4rem;
+	position: relative;
+	margin: auto;
+	width: fit-content;
+}
+
+#portfolio .portfolio-header-button {
+	position: absolute;
+	left: calc(100% + 1rem);
+	top: 9px;
+	background-color: transparent;
+	border: none;
+	color: black;
+	padding: 0;
+	display: flex;
+	gap: 4px;
+	align-items: center;
+	cursor: pointer;
+}
+
+#portfolio .portfolio-header-button img {
+	width: 15px;
+}
+
+#categories {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 10px;
+	margin-bottom: 2em;
+}
+
+#categories .category-button {
+	height: 37px;
+	padding: 0 10px;
+	color: #1D6154;
+	border: solid 1px #1D6154;
+	font-size: 16px;
+	font-weight: 700;
+	border-radius: 60px;
+	background: transparent;
+	cursor: pointer;
+}
+
+#categories .category-button.active {
+	background-color: #1D6154;
+	color: white;
+}
+
+#gallery {
+	width: 100%;
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+	grid-column-gap: 20px;
+	grid-row-gap: 20px;
+}
+
+#gallery img {
+	width: 100%;
+
+}
+#contact {
+	width: 50%;
+margin: auto;
+}
+#contact > * {
+	text-align: center;
+
+}
+#contact h2{
+	margin-bottom: 20px;
+}
+#contact form {
+	text-align: left;
+	margin-top:30px;
+	display: flex;
+	flex-direction: column;
+}
+
+#contact input {
+	height: 50px;
+	font-size: 1.2em;
+	border: none;
+	box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.09);
+}
+#contact label {
+	margin: 2em 0 1em 0;
+}
+#contact textarea {
+	border: none;
+	box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.09);
+}
+
+#editModeBanner {
+	top: 0;
+	left: 0;
+	width: 100%;
+	position: absolute;
+	background-color: black;
+	color: white;
+	height: 59px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 21px;
+}
+
+#editModeBanner.disabled,
+#categories.disabled,
+#openEditWorksPopoverButton.disabled {
+	display: none;
+}
+
+body:not(:has(#editModeBanner.disabled)) {
+	padding-top: 59px;
+}
+
+[popover] {
+	background-color: white;
+	border-radius: 10px;
+	width: min(50%, 40rem);
+	height: fit-content;
+	inset: 0;
+	margin: auto;
+}
+
+[popover]::backdrop {
+	background-color: #0000004D;
+}
+
+.popover-header {
+	display: flex;
+	flex-direction: row-reverse;
+	justify-content: space-between;
+	padding: 2rem;
+	padding-bottom: 0;
+}
+
+.popover-header-button {
+	padding: 0;
+	display: flex;
+	background-color: transparent;
+	border: none;
+	cursor: pointer;
+}
+
+.popover-content {
+	padding: 2rem 4rem;
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+}
+
+.popover-content h2 {
+	font-size: 26px;
+	font-weight: 400;
+	color: black;
+	text-align: center;
+}
+
+.popover-button {
+	width: 237px;
+	height: 36px;
+	border-radius: 999px;
+	border: none;
+	background-color: #1D6154;
+	color: white;
+	font-family: 'Syne';
+	font-weight: 700;
+	cursor: pointer;
+	margin: auto;
+}
+
+.popover-button:disabled {
+	background-color: #A7A7A7;
+	color: white;
+}
+
+.separator {
+	width: 100%;
+	height: 1px;
+	background-color: #B3B3B3;
+}
+
+#deletableWorks {
+	width: 100%;
+	display: grid;
+	grid-template-columns: repeat(5, 1fr);
+	row-gap: 1rem;
+	column-gap: .5rem;
+}
+
+.deletable-work {
+	position: relative;
+}
+
+.deletable-work-img {
+	object-fit: cover;
+	width: 100%;
+}
+
+.deletable-work-button {
+	position: absolute;
+	top: 5px;
+	right: 5px;
+	border-radius: 2px;
+	background-color: black;
+	border: none;
+	cursor: pointer;
+}
+
+#fileUploadInput {
+	display: none;
+}
+
+.file-upload {
+	background-color: #E8F1F6;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 2rem;
+	gap: .5rem;
+	border-radius: 3px;
+}
+
+.file-upload.file-upload-uploaded {
+	padding-top: 0;
+	padding-bottom: 0;
+	height: 170px;
+}
+
+.file-upload .file-upload-preview {
+	height: 100%;
+	width: auto;
+	margin: 0;
+}
+
+.file-upload img {
+	width: 68px;
+	margin-bottom: .5rem;
+}
+.file-upload-caption {
+	font-size: 10px;
+	font-weight: 400;
+	color: #444444;
+}
+
+#fileUploadButton {
+	background-color: #CBD6DC;
+	color: #306685;
+	border-radius: 999px;
+	width: 173px;
+	height: 36px;
+	border: none;
+}
+
+#createWorkForm {
+	text-align: left;
+	margin-top:30px;
+	display: flex;
+	flex-direction: column;
+}
